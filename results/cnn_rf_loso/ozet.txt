@@ -1,0 +1,23 @@
+CNN koþu sayýsý: 21 (seed x kat)
+
+Seed bazýnda LOSO doðruluðu (7 katýn ortalamasý, %):
+  CNN: seed0=83.9, seed1=83.5, seed2=84.1  | ort=83.8, seedler arasý SD=0.27
+  RF: seed0=83.5, seed1=83.8, seed2=83.5  | ort=83.6, seedler arasý SD=0.16
+
+Katýlýmcý bazýnda 3 seed ortalamasý (%):
+      CNN_acc  RF_acc  fark  CNN_F1  RF_F1
+kisi                                      
+K01      86.3    83.3   3.0    85.9   82.7
+K02      82.3    84.2  -1.9    82.0   84.1
+K03      91.3    90.9   0.3    91.2   91.1
+K04      78.3    86.4  -8.1    78.0   86.4
+K05      78.3    78.0   0.2    78.1   76.7
+K06      85.9    81.9   4.0    85.7   82.3
+K07      84.4    80.4   4.0    84.2   80.1
+
+Ortalama ± SD (katýlýmcýlar arasý, ddof=1): CNN 83.8 ± 4.6, RF 83.6 ± 4.2, fark +0.2
+CNN macro-F1 ort: 83.6, RF macro-F1 ort: 83.3
+
+Wilcoxon iþaretli sýra (n=7, iki yönlü, katýlýmcý baþýna 3 seed ortalamasý):
+  doðruluk: W=10.0, p=0.5781  (CNN>RF olan katýlýmcý: 5/7)
+  macro-F1: W=10.0, p=0.5781

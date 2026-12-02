@@ -1,0 +1,44 @@
+{
+  "K01": {
+    "studio_enerji_mean_abs_diff": 0.023692045360803604,
+    "toplam_enerji_ort": 0.687069296836853,
+    "toplam_enerji_medyan": 0.6948891878128052,
+    "ort_piksel": 0.07519163936376572
+  },
+  "K02": {
+    "studio_enerji_mean_abs_diff": 0.027166839689016342,
+    "toplam_enerji_ort": 0.787838339805603,
+    "toplam_enerji_medyan": 0.824347972869873,
+    "ort_piksel": 0.08083365112543106
+  },
+  "K03": {
+    "studio_enerji_mean_abs_diff": 0.024522647261619568,
+    "toplam_enerji_ort": 0.7111567258834839,
+    "toplam_enerji_medyan": 0.67095947265625,
+    "ort_piksel": 0.07025789469480515
+  },
+  "K04": {
+    "studio_enerji_mean_abs_diff": 0.024487705901265144,
+    "toplam_enerji_ort": 0.710143506526947,
+    "toplam_enerji_medyan": 0.6999401450157166,
+    "ort_piksel": 0.07241964340209961
+  },
+  "K05": {
+    "studio_enerji_mean_abs_diff": 0.020508049055933952,
+    "toplam_enerji_ort": 0.5947334170341492,
+    "toplam_enerji_medyan": 0.5901265740394592,
+    "ort_piksel": 0.04629703611135483
+  },
+  "K06": {
+    "studio_enerji_mean_abs_diff": 0.029228758066892624,
+    "toplam_enerji_ort": 0.847633957862854,
+    "toplam_enerji_medyan": 0.8278533220291138,
+    "ort_piksel": 0.08400771021842957
+  },
+  "K07": {
+    "studio_enerji_mean_abs_diff": 0.019580915570259094,
+    "toplam_enerji_ort": 0.5678465962409973,
+    "toplam_enerji_medyan": 0.5631189346313477,
+    "ort_piksel": 0.06170523166656494
+  }
+}

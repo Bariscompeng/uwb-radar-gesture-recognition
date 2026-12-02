@@ -1,0 +1,18 @@
+# Üretilebilir büyük ara dosyalar
+pilot.npz
+*.zip
+
+# Studio çalışma çıktıları
+sonuclar/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editör / işletim sistemi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

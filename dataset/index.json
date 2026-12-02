@@ -1,0 +1,566 @@
+{
+  "dataset_version": "5.0-studio",
+  "sessions": [
+    {
+      "dosya": "walabot_K01_30cm_S01_20260715_181400.npz",
+      "kisi": "K01",
+      "mesafe_cm": 30,
+      "oturum": 1,
+      "n_ornek": 168,
+      "mock": false,
+      "tetikleme_modu": "studio_manuel",
+      "avg_fps": 18.85,
+      "sinif_dagilimi": {
+        "push": 26,
+        "pull": 26,
+        "swipe_right": 24,
+        "swipe_left": 18,
+        "wave": 23,
+        "circle": 23,
+        "idle": 28
+      },
+      "tarih": "20260715_181400"
+    },
+    {
+      "dosya": "walabot_K01_30cm_S02_20260717_213007.npz",
+      "kisi": "K01",
+      "mesafe_cm": 30,
+      "oturum": 2,
+      "n_ornek": 168,
+      "mock": false,
+      "tetikleme_modu": "studio_manuel",
+      "avg_fps": 19.18,
+      "sinif_dagilimi": {
+        "push": 27,
+        "pull": 21,
+        "swipe_right": 20,
+        "swipe_left": 27,
+        "wave": 26,
+        "circle": 25,
+        "idle": 22
+      },
+      "tarih": "20260717_213007"
+    },
+    {
+      "dosya": "walabot_K01_30cm_S03_20260718_224947.npz",
+      "kisi": "K01",
+      "mesafe_cm": 30,
+      "oturum": 3,
+      "n_ornek": 168,
+      "mock": false,
+      "tetikleme_modu": "studio_manuel",
+      "avg_fps": 19.15,
+      "sinif_dagilimi": {
+        "push": 22,
+        "pull": 25,
+        "swipe_right": 25,
+        "swipe_left": 23,
+        "wave": 28,
+        "circle": 21,
+        "idle": 24
+      },
+      "tarih": "20260718_224947"
+    },
+    {
+      "dosya": "walabot_K01_30cm_S04_20260721_230727.npz",
+      "kisi": "K01",
+      "mesafe_cm": 30,
+      "oturum": 4,
+      "n_ornek": 168,
+      "mock": false,
+      "tetikleme_modu": "studio_manuel",
+      "avg_fps": 19.28,
+      "sinif_dagilimi": {
+        "push": 21,
+        "pull": 24,
+        "swipe_right": 27,
+        "swipe_left": 28,
+        "wave": 19,
+        "circle": 27,
+        "idle": 22
+      },
+      "tarih": "20260721_230727"
+    },
+    {
+      "dosya": "walabot_K02_30cm_S01_20260801_110500.npz",
+      "kisi": "K02",
+      "mesafe_cm": 30,
+      "oturum": 1,
+      "n_ornek": 168,
+      "mock": false,
+      "tetikleme_modu": "studio_manuel",
+      "avg_fps": 19.01,
+      "sinif_dagilimi": {
+        "push": 22,
+        "pull": 31,
+        "swipe_right": 26,
+        "swipe_left": 23,
+        "wave": 25,
+        "circle": 23,
+        "idle": 18
+      },
+      "tarih": "20260801_110500"
+    },
+    {
+      "dosya": "walabot_K02_30cm_S02_20260803_090156.npz",
+      "kisi": "K02",
+      "mesafe_cm": 30,
+      "oturum": 2,
+      "n_ornek": 168,
+      "mock": false,
+      "tetikleme_modu": "studio_manuel",
+      "avg_fps": 18.34,
+      "sinif_dagilimi": {
+        "push": 23,
+        "pull": 25,
+        "swipe_right": 26,
+        "swipe_left": 18,
+        "wave": 28,
+        "circle": 29,
+        "idle": 19
+      },
+      "tarih": "20260803_090156"
+    },
+    {
+      "dosya": "walabot_K02_30cm_S03_20260805_083440.npz",
+      "kisi": "K02",
+      "mesafe_cm": 30,
+      "oturum": 3,
+      "n_ornek": 168,
+      "mock": false,
+      "tetikleme_modu": "studio_manuel",
+      "avg_fps": 18.58,
+      "sinif_dagilimi": {
+        "push": 20,
+        "pull": 18,
+        "swipe_right": 22,
+        "swipe_left": 28,
+        "wave": 20,
+        "circle": 24,
+        "idle": 36
+      },
+      "tarih": "20260805_083440"
+    },
+    {
+      "dosya": "walabot_K02_30cm_S04_20260808_092637.npz",
+      "kisi": "K02",
+      "mesafe_cm": 30,
+      "oturum": 4,
+      "n_ornek": 168,
+      "mock": false,
+      "tetikleme_modu": "studio_manuel",
+      "avg_fps": 19.24,
+      "sinif_dagilimi": {
+        "push": 31,
+        "pull": 22,
+        "swipe_right": 22,
+        "swipe_left": 27,
+        "wave": 23,
+        "circle": 20,
+        "idle": 23
+      },
+      "tarih": "20260808_092637"
+    },
+    {
+      "dosya": "walabot_K03_30cm_S01_20260805_211800.npz",
+      "kisi": "K03",
+      "mesafe_cm": 30,
+      "oturum": 1,
+      "n_ornek": 168,
+      "mock": false,
+      "tetikleme_modu": "studio_manuel",
+      "avg_fps": 19.6,
+      "sinif_dagilimi": {
+        "push": 20,
+        "pull": 28,
+        "swipe_right": 25,
+        "swipe_left": 25,
+        "wave": 28,
+        "circle": 21,
+        "idle": 21
+      },
+      "tarih": "20260805_211800"
+    },
+    {
+      "dosya": "walabot_K03_30cm_S02_20260808_224902.npz",
+      "kisi": "K03",
+      "mesafe_cm": 30,
+      "oturum": 2,
+      "n_ornek": 168,
+      "mock": false,
+      "tetikleme_modu": "studio_manuel",
+      "avg_fps": 18.68,
+      "sinif_dagilimi": {
+        "push": 27,
+        "pull": 24,
+        "swipe_right": 25,
+        "swipe_left": 24,
+        "wave": 20,
+        "circle": 23,
+        "idle": 25
+      },
+      "tarih": "20260808_224902"
+    },
+    {
+      "dosya": "walabot_K03_30cm_S03_20260810_004104.npz",
+      "kisi": "K03",
+      "mesafe_cm": 30,
+      "oturum": 3,
+      "n_ornek": 168,
+      "mock": false,
+      "tetikleme_modu": "studio_manuel",
+      "avg_fps": 19.41,
+      "sinif_dagilimi": {
+        "push": 29,
+        "pull": 21,
+        "swipe_right": 27,
+        "swipe_left": 18,
+        "wave": 23,
+        "circle": 28,
+        "idle": 22
+      },
+      "tarih": "20260810_004104"
+    },
+    {
+      "dosya": "walabot_K03_30cm_S04_20260812_222446.npz",
+      "kisi": "K03",
+      "mesafe_cm": 30,
+      "oturum": 4,
+      "n_ornek": 168,
+      "mock": false,
+      "tetikleme_modu": "studio_manuel",
+      "avg_fps": 19.12,
+      "sinif_dagilimi": {
+        "push": 20,
+        "pull": 23,
+        "swipe_right": 19,
+        "swipe_left": 29,
+        "wave": 25,
+        "circle": 24,
+        "idle": 28
+      },
+      "tarih": "20260812_222446"
+    },
+    {
+      "dosya": "walabot_K04_30cm_S01_20260818_143000.npz",
+      "kisi": "K04",
+      "mesafe_cm": 30,
+      "oturum": 1,
+      "n_ornek": 167,
+      "mock": false,
+      "tetikleme_modu": "studio_manuel",
+      "avg_fps": 19.42,
+      "sinif_dagilimi": {
+        "push": 28,
+        "pull": 27,
+        "swipe_right": 25,
+        "swipe_left": 21,
+        "wave": 20,
+        "circle": 23,
+        "idle": 23
+      },
+      "tarih": "20260818_143000"
+    },
+    {
+      "dosya": "walabot_K04_30cm_S02_20260821_143420.npz",
+      "kisi": "K04",
+      "mesafe_cm": 30,
+      "oturum": 2,
+      "n_ornek": 168,
+      "mock": false,
+      "tetikleme_modu": "studio_manuel",
+      "avg_fps": 19.21,
+      "sinif_dagilimi": {
+        "push": 15,
+        "pull": 27,
+        "swipe_right": 24,
+        "swipe_left": 26,
+        "wave": 24,
+        "circle": 24,
+        "idle": 28
+      },
+      "tarih": "20260821_143420"
+    },
+    {
+      "dosya": "walabot_K04_30cm_S03_20260822_175451.npz",
+      "kisi": "K04",
+      "mesafe_cm": 30,
+      "oturum": 3,
+      "n_ornek": 168,
+      "mock": false,
+      "tetikleme_modu": "studio_manuel",
+      "avg_fps": 19.09,
+      "sinif_dagilimi": {
+        "push": 34,
+        "pull": 20,
+        "swipe_right": 18,
+        "swipe_left": 25,
+        "wave": 25,
+        "circle": 23,
+        "idle": 23
+      },
+      "tarih": "20260822_175451"
+    },
+    {
+      "dosya": "walabot_K04_30cm_S04_20260825_173403.npz",
+      "kisi": "K04",
+      "mesafe_cm": 30,
+      "oturum": 4,
+      "n_ornek": 168,
+      "mock": false,
+      "tetikleme_modu": "studio_manuel",
+      "avg_fps": 19.75,
+      "sinif_dagilimi": {
+        "push": 19,
+        "pull": 22,
+        "swipe_right": 29,
+        "swipe_left": 24,
+        "wave": 27,
+        "circle": 26,
+        "idle": 21
+      },
+      "tarih": "20260825_173403"
+    },
+    {
+      "dosya": "walabot_K05_30cm_S01_20260829_104000.npz",
+      "kisi": "K05",
+      "mesafe_cm": 30,
+      "oturum": 1,
+      "n_ornek": 167,
+      "mock": false,
+      "tetikleme_modu": "studio_manuel",
+      "avg_fps": 18.94,
+      "sinif_dagilimi": {
+        "push": 17,
+        "pull": 23,
+        "swipe_right": 28,
+        "swipe_left": 19,
+        "wave": 22,
+        "circle": 30,
+        "idle": 28
+      },
+      "tarih": "20260829_104000"
+    },
+    {
+      "dosya": "walabot_K05_30cm_S02_20260901_121929.npz",
+      "kisi": "K05",
+      "mesafe_cm": 30,
+      "oturum": 2,
+      "n_ornek": 168,
+      "mock": false,
+      "tetikleme_modu": "studio_manuel",
+      "avg_fps": 18.45,
+      "sinif_dagilimi": {
+        "push": 23,
+        "pull": 29,
+        "swipe_right": 16,
+        "swipe_left": 30,
+        "wave": 25,
+        "circle": 25,
+        "idle": 20
+      },
+      "tarih": "20260901_121929"
+    },
+    {
+      "dosya": "walabot_K05_30cm_S03_20260904_131109.npz",
+      "kisi": "K05",
+      "mesafe_cm": 30,
+      "oturum": 3,
+      "n_ornek": 168,
+      "mock": false,
+      "tetikleme_modu": "studio_manuel",
+      "avg_fps": 18.96,
+      "sinif_dagilimi": {
+        "push": 29,
+        "pull": 22,
+        "swipe_right": 24,
+        "swipe_left": 28,
+        "wave": 29,
+        "circle": 15,
+        "idle": 21
+      },
+      "tarih": "20260904_131109"
+    },
+    {
+      "dosya": "walabot_K05_30cm_S04_20260907_140751.npz",
+      "kisi": "K05",
+      "mesafe_cm": 30,
+      "oturum": 4,
+      "n_ornek": 168,
+      "mock": false,
+      "tetikleme_modu": "studio_manuel",
+      "avg_fps": 18.33,
+      "sinif_dagilimi": {
+        "push": 27,
+        "pull": 22,
+        "swipe_right": 28,
+        "swipe_left": 19,
+        "wave": 20,
+        "circle": 26,
+        "idle": 26
+      },
+      "tarih": "20260907_140751"
+    },
+    {
+      "dosya": "walabot_K06_30cm_S01_20260912_161000.npz",
+      "kisi": "K06",
+      "mesafe_cm": 30,
+      "oturum": 1,
+      "n_ornek": 167,
+      "mock": false,
+      "tetikleme_modu": "studio_manuel",
+      "avg_fps": 19.14,
+      "sinif_dagilimi": {
+        "push": 31,
+        "pull": 21,
+        "swipe_right": 23,
+        "swipe_left": 18,
+        "wave": 23,
+        "circle": 26,
+        "idle": 25
+      },
+      "tarih": "20260912_161000"
+    },
+    {
+      "dosya": "walabot_K06_30cm_S02_20260913_160811.npz",
+      "kisi": "K06",
+      "mesafe_cm": 30,
+      "oturum": 2,
+      "n_ornek": 168,
+      "mock": false,
+      "tetikleme_modu": "studio_manuel",
+      "avg_fps": 19.35,
+      "sinif_dagilimi": {
+        "push": 15,
+        "pull": 31,
+        "swipe_right": 26,
+        "swipe_left": 28,
+        "wave": 24,
+        "circle": 28,
+        "idle": 16
+      },
+      "tarih": "20260913_160811"
+    },
+    {
+      "dosya": "walabot_K06_30cm_S03_20260916_152832.npz",
+      "kisi": "K06",
+      "mesafe_cm": 30,
+      "oturum": 3,
+      "n_ornek": 168,
+      "mock": false,
+      "tetikleme_modu": "studio_manuel",
+      "avg_fps": 19.71,
+      "sinif_dagilimi": {
+        "push": 25,
+        "pull": 16,
+        "swipe_right": 26,
+        "swipe_left": 27,
+        "wave": 25,
+        "circle": 21,
+        "idle": 28
+      },
+      "tarih": "20260916_152832"
+    },
+    {
+      "dosya": "walabot_K06_30cm_S04_20260918_161809.npz",
+      "kisi": "K06",
+      "mesafe_cm": 30,
+      "oturum": 4,
+      "n_ornek": 168,
+      "mock": false,
+      "tetikleme_modu": "studio_manuel",
+      "avg_fps": 18.51,
+      "sinif_dagilimi": {
+        "push": 25,
+        "pull": 28,
+        "swipe_right": 21,
+        "swipe_left": 23,
+        "wave": 24,
+        "circle": 21,
+        "idle": 26
+      },
+      "tarih": "20260918_161809"
+    },
+    {
+      "dosya": "walabot_K07_30cm_S01_20260926_132000.npz",
+      "kisi": "K07",
+      "mesafe_cm": 30,
+      "oturum": 1,
+      "n_ornek": 167,
+      "mock": false,
+      "tetikleme_modu": "studio_manuel",
+      "avg_fps": 19.36,
+      "sinif_dagilimi": {
+        "push": 21,
+        "pull": 21,
+        "swipe_right": 21,
+        "swipe_left": 21,
+        "wave": 27,
+        "circle": 27,
+        "idle": 29
+      },
+      "tarih": "20260926_132000"
+    },
+    {
+      "dosya": "walabot_K07_30cm_S02_20260927_125940.npz",
+      "kisi": "K07",
+      "mesafe_cm": 30,
+      "oturum": 2,
+      "n_ornek": 168,
+      "mock": false,
+      "tetikleme_modu": "studio_manuel",
+      "avg_fps": 19.41,
+      "sinif_dagilimi": {
+        "push": 23,
+        "pull": 22,
+        "swipe_right": 32,
+        "swipe_left": 22,
+        "wave": 21,
+        "circle": 24,
+        "idle": 24
+      },
+      "tarih": "20260927_125940"
+    },
+    {
+      "dosya": "walabot_K07_30cm_S03_20260930_123837.npz",
+      "kisi": "K07",
+      "mesafe_cm": 30,
+      "oturum": 3,
+      "n_ornek": 168,
+      "mock": false,
+      "tetikleme_modu": "studio_manuel",
+      "avg_fps": 18.5,
+      "sinif_dagilimi": {
+        "push": 29,
+        "pull": 28,
+        "swipe_right": 22,
+        "swipe_left": 25,
+        "wave": 20,
+        "circle": 19,
+        "idle": 25
+      },
+      "tarih": "20260930_123837"
+    },
+    {
+      "dosya": "walabot_K07_30cm_S04_20261001_120838.npz",
+      "kisi": "K07",
+      "mesafe_cm": 30,
+      "oturum": 4,
+      "n_ornek": 168,
+      "mock": false,
+      "tetikleme_modu": "studio_manuel",
+      "avg_fps": 19.61,
+      "sinif_dagilimi": {
+        "push": 23,
+        "pull": 25,
+        "swipe_right": 21,
+        "swipe_left": 28,
+        "wave": 28,
+        "circle": 26,
+        "idle": 17
+      },
+      "tarih": "20261001_120838"
+    }
+  ],
+  "toplam_ornek": 4700
+}

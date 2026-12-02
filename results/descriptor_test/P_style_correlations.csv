@@ -1,0 +1,6 @@
+x,y,spearman_rho,p,yorum
+circle_depth_ratio,f1_circle_kin,-0.7142857142857144,0.07134356146753759,circle tanınırlığı ↔ derinlik bileşeni (H1 öngörüsü: pozitif)
+circle_rho_median,f1_circle_kin,0.7142857142857144,0.07134356146753759,circle tanınırlığı ↔ faz tutarlılığı
+median_rms_radius_cm,delta_macro_f1,0.3571428571428572,0.4316113520383278,normalizasyon kazancı ↔ genlik (H3 öngörüsü: negatif)
+median_active_frames,delta_macro_f1,0.41443123283995714,0.3552689437660521,normalizasyon kazancı ↔ süre (H3 öngörüsü: pozitif)
+median_rms_radius_cm,macro_f1_kin,-0.5,0.25316999510032273,temel başarı ↔ genlik

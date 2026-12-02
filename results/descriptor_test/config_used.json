@@ -1,0 +1,32 @@
+{
+  "r_min_cm": 10.0,
+  "r_step_cm": 2.0,
+  "phi_min_deg": -45.0,
+  "phi_step_deg": 5.0,
+  "T": 24,
+  "alpha": 0.2,
+  "guard": 2,
+  "smooth": 3,
+  "energy_floor_pct": 10.0,
+  "q": 0.1,
+  "q_min_pixels": 4,
+  "beta": 2.0,
+  "beta_kin": 1.0,
+  "peak_min": 0.05,
+  "tukey_alpha": 0.0,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "n_trees": 500,
+  "n_boot": 10000,
+  "n_jobs": -1,
+  "wave_label": "wave",
+  "circle_label": "circle",
+  "data": "pilot.npz",
+  "meta": null,
+  "kin_source": "özgün modül (kin_ozgun.py)",
+  "n_samples": 4700,
+  "T0": 30
+}
